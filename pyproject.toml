@@ -1,0 +1,20 @@
+[project]
+name = "data-manager-processor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.86.0",
+    "pdfplumber>=0.11.7",
+    "pycryptodome>=3.23.0",
+    "pypdf2>=3.0.1",
+]
+
+[tool.flake8]
+max-line-length = 120
+
+[dependency-groups]
+dev = [
+    "flake8-pyproject>=1.2.3",
+]
